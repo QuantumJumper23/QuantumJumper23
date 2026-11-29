@@ -55,6 +55,6 @@
 <h2>Contributions</h2>
 <ul>
   <li><strong>Tencent/WeKnora</strong> — Corrected model-editor API-key labels. <a href="https://github.com/Tencent/WeKnora/pull/5735">PR #5735</a> · Merged.</li>
-  <li><strong>Tencent/WeKnora</strong> — Submitted localization for chat branch tooltips. <a href="https://github.com/Tencent/WeKnora/pull/5922">PR #5922</a>.</li>
+  <li><strong>Tencent/WeKnora</strong> — Submitted localization for chat branch tooltips. <a href="https://github.com/Tencent/WeKnora/pull/5922">PR #5922</a>. Merged</li>
   <li><strong>jonesy-b-dev/LinuxInstallScripts</strong> — Corrected the OpenSSH package name and installer messages. <a href="https://github.com/jonesy-b-dev/LinuxInstallScripts/pull/8">PR #8</a> · Merged.</li>
 </ul>
