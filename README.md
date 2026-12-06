@@ -5,6 +5,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=21&amp;pause=1000&amp;color=A78BFA&amp;width=600&amp;lines=Building+tools+with+Go+and+TypeScript;Exploring+systems+with+C+and+C%2B%2B;Creating+web+interfaces+with+React" alt="Building tools with Go and TypeScript. Exploring systems with C and C++. Creating web interfaces with React.">
 </p>
 <p>
+  <p>
+  <img
+    src="https://komarev.com/ghpvc/?username=QuantumJumper23&color=A78BFA&style=flat-square&label=Profile+Views"
+    alt="Profile Views"
+  >
+</p>
   <img src="https://skillicons.dev/icons?i=c,cpp,go,python,js,ts,react,html,css,bun,bash,linux,git,github&amp;theme=dark&amp;perline=7" alt="C, C++, Go, Python, JavaScript, TypeScript, React, HTML, CSS, Bun, Bash, Linux, Git, GitHub">
 </p>
 <p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48"></p>
