@@ -122,8 +122,8 @@
     <a href="https://github.com/Tencent/WeKnora/pull/6511">PR #6511</a>
   </li>
    <li>
-    Fixed incorrect chat session grouping across daylight saving time transitions, with regression tests.
-    <a href="https://github.com/Tencent/WeKnora/pull/6433">PR #6433</a>
+   Corrected FAQ import status indicators and localized import results, with regression tests.
+    <a href="https://github.com/Tencent/WeKnora/pull/6678">PR #6678</a>
   </li>
 </ul>
 
@@ -133,8 +133,9 @@
  
 
   <li>
-    Corrected FAQ import status indicators and localized import results, with regression tests.
-    <a href="https://github.com/Tencent/WeKnora/pull/6678">PR #6678</a>
+     Fixed incorrect chat session grouping across daylight saving time transitions, with regression tests.
+    <a href="https://github.com/Tencent/WeKnora/pull/6433">PR #6433</a>
+    
   </li>
 </ul>
 
