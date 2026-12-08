@@ -121,15 +121,16 @@
     Fixed an infinite FAQ retry loop causing repeated error notifications when loading FAQ entries fails, with regression tests.
     <a href="https://github.com/Tencent/WeKnora/pull/6511">PR #6511</a>
   </li>
+   <li>
+    Fixed incorrect chat session grouping across daylight saving time transitions, with regression tests.
+    <a href="https://github.com/Tencent/WeKnora/pull/6433">PR #6433</a>
+  </li>
 </ul>
 
 <h4>Open Pull Requests</h4>
 
 <ul>
-  <li>
-    Fixed incorrect chat session grouping across daylight saving time transitions, with regression tests.
-    <a href="https://github.com/Tencent/WeKnora/pull/6433">PR #6433</a>
-  </li>
+ 
 
   <li>
     Corrected FAQ import status indicators and localized import results, with regression tests.
